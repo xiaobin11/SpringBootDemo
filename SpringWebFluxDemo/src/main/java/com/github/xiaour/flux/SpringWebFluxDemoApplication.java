@@ -7,6 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SpringWebFluxDemoApplication {
 
     public static void main(String[] args) {
+        System.out.println("Application starting...");
         SpringApplication.run(SpringWebFluxDemoApplication.class, args);
     }
 
