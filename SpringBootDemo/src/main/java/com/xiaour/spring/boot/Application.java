@@ -32,6 +32,7 @@ public class Application  extends SpringBootServletInitializer implements Embedd
 	 * @param args
 	 */
     public static void main(String ... args){
+        System.out.println("Application starting...");
         SpringApplication.run(Application.class, args);
     }
 

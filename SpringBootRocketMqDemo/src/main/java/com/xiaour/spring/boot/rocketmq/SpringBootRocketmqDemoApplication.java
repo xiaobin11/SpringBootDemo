@@ -7,6 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SpringBootRocketmqDemoApplication {
 
 	public static void main(String[] args) {
+		System.out.println("Application starting...");
 		SpringApplication.run(SpringBootRocketmqDemoApplication.class, args);
 	}
 }
